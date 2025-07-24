@@ -19,90 +19,42 @@ The goal of this exercise is to apply styles to elements that are descendants of
 # --hints--
 
 You should have a background color of `yellow` on your descendants.
-
+ 
 ```js
-const styleOne = new __helpers.CSSHelp(document).getStyle('.container .text');
-const styleTwo =  new __helpers.CSSHelp(document).getStyle('div p');
-const styleThree =  new __helpers.CSSHelp(document).getStyle('div .text');
-const styleFour =  new __helpers.CSSHelp(document).getStyle('.container p');
 
-const styles = [styleOne, styleTwo, styleThree, styleFour];
-
-function getCorrectStyle(){
-    for(let i = 0; i < styles.length; i++){
-        if(styles[i] != undefined){
-            return styles[i];
-        }
-    }
-}
-
-assert(getCorrectStyle()?.backgroundColor === 'yellow');
+const el = document.querySelector('.container .text');
+const style = window.getComputedStyle(el);
+assert.equal(style.backgroundColor, 'yellow');
 
 ```
 
 You should have a text color of `red` on your descendants.
 
 ```js
-const styleOne = new __helpers.CSSHelp(document).getStyle('.container .text');
-const styleTwo =  new __helpers.CSSHelp(document).getStyle('div p');
-const styleThree =  new __helpers.CSSHelp(document).getStyle('div .text');
-const styleFour =  new __helpers.CSSHelp(document).getStyle('.container p');
 
-const styles = [styleOne, styleTwo, styleThree, styleFour];
-
-function getCorrectStyle(){
-    for(let i = 0; i < styles.length; i++){
-        if(styles[i] != undefined){
-            return styles[i];
-        }
-    }
-}
-
-assert(getCorrectStyle()?.color === 'red');
+const el = document.querySelector('.container .text');
+const style = window.getComputedStyle(el);
+assert.equal(style.color, 'red');
 
 ```
 
 You should have a font size of `20px` on your descendants.
 
 ```js
-const styleOne = new __helpers.CSSHelp(document).getStyle('.container .text');
-const styleTwo =  new __helpers.CSSHelp(document).getStyle('div p');
-const styleThree =  new __helpers.CSSHelp(document).getStyle('div .text');
-const styleFour =  new __helpers.CSSHelp(document).getStyle('.container p');
 
-const styles = [styleOne, styleTwo, styleThree, styleFour];
-
-function getCorrectStyle(){
-    for(let i = 0; i < styles.length; i++){
-        if(styles[i] != undefined){
-            return styles[i];
-        }
-    }
-}
-
-assert(getCorrectStyle()?.fontSize === '20px');
+const el = document.querySelector('.container .text');
+const style = window.getComputedStyle(el);
+assert.equal(style.fontSize, '20px');
 
 ```
 
 You should center align the text on your descendants.
 
 ```js
-const styleOne = new __helpers.CSSHelp(document).getStyle('.container .text');
-const styleTwo =  new __helpers.CSSHelp(document).getStyle('div p');
-const styleThree =  new __helpers.CSSHelp(document).getStyle('div .text');
-const styleFour =  new __helpers.CSSHelp(document).getStyle('.container p');
 
-const styles = [styleOne, styleTwo, styleThree, styleFour];
-
-function getCorrectStyle(){
-    for(let i = 0; i < styles.length; i++){
-        if(styles[i] != undefined){
-            return styles[i];
-        }
-    }
-}
-
-assert(getCorrectStyle()?.textAlign === 'center');
+const el = document.querySelector('.container .text');
+const style = window.getComputedStyle(el);
+assert.equal(style.textAlign, 'center');
 
 ```
 
